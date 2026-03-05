@@ -17,8 +17,7 @@ export default function ContactPage() {
 
   const footerColumns = [
     {
-      title: "Services",
-      items: [
+      title: "Services",      items: [
         { label: "Buy", href: "/listings" },
         { label: "Sell", href: "/contact" },
         { label: "Invest", href: "/market" },
@@ -26,8 +25,7 @@ export default function ContactPage() {
       ],
     },
     {
-      title: "Company",
-      items: [
+      title: "Company",      items: [
         { label: "About", href: "/about" },
         { label: "Our Team", href: "/about" },
         { label: "Market Insights", href: "/market" },
@@ -35,8 +33,7 @@ export default function ContactPage() {
       ],
     },
     {
-      title: "Connect",
-      items: [
+      title: "Connect",      items: [
         { label: "Facebook", href: "https://facebook.com" },
         { label: "Instagram", href: "https://instagram.com" },
         { label: "LinkedIn", href: "https://linkedin.com" },
@@ -44,8 +41,7 @@ export default function ContactPage() {
       ],
     },
     {
-      title: "Resources",
-      items: [
+      title: "Resources",      items: [
         { label: "Blog", href: "#" },
         { label: "Buying Guide", href: "#" },
         { label: "Selling Guide", href: "#" },
