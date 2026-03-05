@@ -17,8 +17,7 @@ export default function PreConstructionPage() {
 
   const footerColumns = [
     {
-      title: "Services",
-      items: [
+      title: "Services",      items: [
         { label: "Buy", href: "/listings" },
         { label: "Sell", href: "/contact" },
         { label: "Invest", href: "/market" },
@@ -26,8 +25,7 @@ export default function PreConstructionPage() {
       ],
     },
     {
-      title: "Company",
-      items: [
+      title: "Company",      items: [
         { label: "About", href: "/about" },
         { label: "Our Team", href: "/about" },
         { label: "Market Insights", href: "/market" },
@@ -35,8 +33,7 @@ export default function PreConstructionPage() {
       ],
     },
     {
-      title: "Connect",
-      items: [
+      title: "Connect",      items: [
         { label: "Facebook", href: "https://facebook.com" },
         { label: "Instagram", href: "https://instagram.com" },
         { label: "LinkedIn", href: "https://linkedin.com" },
@@ -44,8 +41,7 @@ export default function PreConstructionPage() {
       ],
     },
     {
-      title: "Resources",
-      items: [
+      title: "Resources",      items: [
         { label: "Blog", href: "#" },
         { label: "Buying Guide", href: "#" },
         { label: "Selling Guide", href: "#" },
@@ -83,26 +79,11 @@ export default function PreConstructionPage() {
           tag="Pre-Construction Opportunities"
           products={[
             {
-              id: "1",
-              name: "Waterfront Condos - Toronto Harbour",
-              price: "From $650K",
-              imageSrc: "http://img.b2bpic.net/free-photo/miami-beach-ocean-view_649448-234.jpg?_wi=1",
-              imageAlt: "Waterfront condominium development",
-            },
+              id: "1",              name: "Waterfront Condos - Toronto Harbour",              price: "From $650K",              imageSrc: "http://img.b2bpic.net/free-photo/miami-beach-ocean-view_649448-234.jpg?_wi=1",              imageAlt: "Waterfront condominium development"},
             {
-              id: "2",
-              name: "Downtown Core Luxury Residences",
-              price: "From $850K",
-              imageSrc: "http://img.b2bpic.net/free-photo/attractive-woman-reading-magazine-near-panoramic-window_7502-9287.jpg?_wi=1",
-              imageAlt: "Downtown luxury residences",
-            },
+              id: "2",              name: "Downtown Core Luxury Residences",              price: "From $850K",              imageSrc: "http://img.b2bpic.net/free-photo/attractive-woman-reading-magazine-near-panoramic-window_7502-9287.jpg?_wi=1",              imageAlt: "Downtown luxury residences"},
             {
-              id: "3",
-              name: "Markham Tech Hub Mixed-Use",
-              price: "From $450K",
-              imageSrc: "http://img.b2bpic.net/free-photo/vancouver-downtown-architecture-boat-with-water-reflections-dusk-panorama_649448-2636.jpg?_wi=1",
-              imageAlt: "Markham mixed-use development",
-            },
+              id: "3",              name: "Markham Tech Hub Mixed-Use",              price: "From $450K",              imageSrc: "http://img.b2bpic.net/free-photo/vancouver-downtown-architecture-boat-with-water-reflections-dusk-panorama_649448-2636.jpg?_wi=1",              imageAlt: "Markham mixed-use development"},
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
@@ -118,26 +99,11 @@ export default function PreConstructionPage() {
           tag="Early Access Projects"
           products={[
             {
-              id: "4",
-              name: "Riverside Towers - East Toronto",
-              price: "From $550K",
-              imageSrc: "http://img.b2bpic.net/free-photo/vancouver-downtown-architecture-boat-with-water-reflections-dusk-panorama_649448-2636.jpg?_wi=2",
-              imageAlt: "Riverside Towers development",
-            },
+              id: "4",              name: "Riverside Towers - East Toronto",              price: "From $550K",              imageSrc: "http://img.b2bpic.net/free-photo/vancouver-downtown-architecture-boat-with-water-reflections-dusk-panorama_649448-2636.jpg?_wi=2",              imageAlt: "Riverside Towers development"},
             {
-              id: "5",
-              name: "Midtown Modern - Avenue Road",
-              price: "From $1.1M",
-              imageSrc: "http://img.b2bpic.net/free-photo/miami-beach-ocean-view_649448-234.jpg?_wi=2",
-              imageAlt: "Midtown Modern residences",
-            },
+              id: "5",              name: "Midtown Modern - Avenue Road",              price: "From $1.1M",              imageSrc: "http://img.b2bpic.net/free-photo/miami-beach-ocean-view_649448-234.jpg?_wi=2",              imageAlt: "Midtown Modern residences"},
             {
-              id: "6",
-              name: "Liberty Village Lofts - West End",
-              price: "From $625K",
-              imageSrc: "http://img.b2bpic.net/free-photo/attractive-woman-reading-magazine-near-panoramic-window_7502-9287.jpg?_wi=2",
-              imageAlt: "Liberty Village Lofts development",
-            },
+              id: "6",              name: "Liberty Village Lofts - West End",              price: "From $625K",              imageSrc: "http://img.b2bpic.net/free-photo/attractive-woman-reading-magazine-near-panoramic-window_7502-9287.jpg?_wi=2",              imageAlt: "Liberty Village Lofts development"},
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
