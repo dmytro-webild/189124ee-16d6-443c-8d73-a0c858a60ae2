@@ -22,8 +22,7 @@ export default function HomePage() {
 
   const footerColumns = [
     {
-      title: "Services",
-      items: [
+      title: "Services",      items: [
         { label: "Buy", href: "/listings" },
         { label: "Sell", href: "/contact" },
         { label: "Invest", href: "/market" },
@@ -31,8 +30,7 @@ export default function HomePage() {
       ],
     },
     {
-      title: "Company",
-      items: [
+      title: "Company",      items: [
         { label: "About", href: "/about" },
         { label: "Our Team", href: "/about" },
         { label: "Market Insights", href: "/market" },
@@ -40,8 +38,7 @@ export default function HomePage() {
       ],
     },
     {
-      title: "Connect",
-      items: [
+      title: "Connect",      items: [
         { label: "Facebook", href: "https://facebook.com" },
         { label: "Instagram", href: "https://instagram.com" },
         { label: "LinkedIn", href: "https://linkedin.com" },
@@ -49,8 +46,7 @@ export default function HomePage() {
       ],
     },
     {
-      title: "Resources",
-      items: [
+      title: "Resources",      items: [
         { label: "Blog", href: "#" },
         { label: "Buying Guide", href: "#" },
         { label: "Selling Guide", href: "#" },
@@ -91,7 +87,7 @@ export default function HomePage() {
           ]}
           imageSrc="http://img.b2bpic.net/free-photo/view-luxurious-villa-with-modern-architectural-design_23-2151694117.jpg"
           imageAlt="Luxury GTA real estate property"
-          showDimOverlay={true}
+          showDimOverlay={false}
         />
       </div>
 
@@ -131,26 +127,11 @@ export default function HomePage() {
           tag="Exclusive Properties"
           products={[
             {
-              id: "1",
-              name: "Luxury Penthouse - Downtown Toronto",
-              price: "$2.45M",
-              imageSrc: "http://img.b2bpic.net/free-photo/family-is-resting-windowsill-bed_651396-2780.jpg?_wi=1",
-              imageAlt: "Downtown Toronto luxury penthouse",
-            },
+              id: "1",              name: "Luxury Penthouse - Downtown Toronto",              price: "$2.45M",              imageSrc: "http://img.b2bpic.net/free-photo/family-is-resting-windowsill-bed_651396-2780.jpg?_wi=1",              imageAlt: "Downtown Toronto luxury penthouse"},
             {
-              id: "2",
-              name: "Contemporary Estate - Rosedale",
-              price: "$1.89M",
-              imageSrc: "http://img.b2bpic.net/free-photo/swimming-pool-beach-luxury-hotel-type-entertainment-complex-amara-dolce-vita-luxury-hotel-resort-tekirova-kemer-turkey_146671-18719.jpg?_wi=1",
-              imageAlt: "Rosedale contemporary estate home",
-            },
+              id: "2",              name: "Contemporary Estate - Rosedale",              price: "$1.89M",              imageSrc: "http://img.b2bpic.net/free-photo/swimming-pool-beach-luxury-hotel-type-entertainment-complex-amara-dolce-vita-luxury-hotel-resort-tekirova-kemer-turkey_146671-18719.jpg?_wi=1",              imageAlt: "Rosedale contemporary estate home"},
             {
-              id: "3",
-              name: "Modern Townhouse - King West",
-              price: "$1.25M",
-              imageSrc: "http://img.b2bpic.net/free-photo/luxury-bedroom-interior-with-rich-furniture-scenic-view-from-walkout-deck_1258-111483.jpg?_wi=1",
-              imageAlt: "King West modern townhouse",
-            },
+              id: "3",              name: "Modern Townhouse - King West",              price: "$1.25M",              imageSrc: "http://img.b2bpic.net/free-photo/luxury-bedroom-interior-with-rich-furniture-scenic-view-from-walkout-deck_1258-111483.jpg?_wi=1",              imageAlt: "King West modern townhouse"},
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
@@ -166,77 +147,23 @@ export default function HomePage() {
           tag="Testimonials"
           testimonials={[
             {
-              id: "1",
-              name: "Sarah Johnson, Luxury Home Buyer",
-              date: "Date: 15 November 2024",
-              title: "Exceptional service and expertise!",
-              quote:
-                "David's professionalism and market knowledge helped us find our dream home in Rosedale. The entire process was smooth and transparent. Highly recommended!",
-              tag: "Home Purchase",
-              avatarSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg",
-              avatarAlt: "Sarah Johnson",
-              imageSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg?_wi=1",
-            },
+              id: "1",              name: "Sarah Johnson, Luxury Home Buyer",              date: "Date: 15 November 2024",              title: "Exceptional service and expertise!",              quote:
+                "David's professionalism and market knowledge helped us find our dream home in Rosedale. The entire process was smooth and transparent. Highly recommended!",              tag: "Home Purchase",              avatarSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg",              avatarAlt: "Sarah Johnson",              imageSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg?_wi=1"},
             {
-              id: "2",
-              name: "Michael Chen, Investment Property",
-              date: "Date: 08 October 2024",
-              title: "Stellar investment guidance",
-              quote:
-                "Working with David on my investment property was fantastic. His market insights and negotiation skills resulted in an excellent ROI. A true professional!",
-              tag: "Investment Sale",
-              avatarSrc: "http://img.b2bpic.net/free-photo/young-happy-real-estate-agent-giving-house-keys-couple-who-is-buying-new-home_637285-6091.jpg",
-              avatarAlt: "Michael Chen",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-happy-real-estate-agent-giving-house-keys-couple-who-is-buying-new-home_637285-6091.jpg",
-            },
+              id: "2",              name: "Michael Chen, Investment Property",              date: "Date: 08 October 2024",              title: "Stellar investment guidance",              quote:
+                "Working with David on my investment property was fantastic. His market insights and negotiation skills resulted in an excellent ROI. A true professional!",              tag: "Investment Sale",              avatarSrc: "http://img.b2bpic.net/free-photo/young-happy-real-estate-agent-giving-house-keys-couple-who-is-buying-new-home_637285-6091.jpg",              avatarAlt: "Michael Chen",              imageSrc: "http://img.b2bpic.net/free-photo/young-happy-real-estate-agent-giving-house-keys-couple-who-is-buying-new-home_637285-6091.jpg"},
             {
-              id: "3",
-              name: "Lisa Rodriguez, First-Time Buyer",
-              date: "Date: 22 September 2024",
-              title: "Made buying our first home stress-free",
-              quote:
-                "As first-time buyers, we were nervous. David walked us through every step with patience and expertise. We couldn't have asked for a better guide!",
-              tag: "First-Time Purchase",
-              avatarSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg",
-              avatarAlt: "Lisa Rodriguez",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg?_wi=1",
-            },
+              id: "3",              name: "Lisa Rodriguez, First-Time Buyer",              date: "Date: 22 September 2024",              title: "Made buying our first home stress-free",              quote:
+                "As first-time buyers, we were nervous. David walked us through every step with patience and expertise. We couldn't have asked for a better guide!",              tag: "First-Time Purchase",              avatarSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg",              avatarAlt: "Lisa Rodriguez",              imageSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg?_wi=1"},
             {
-              id: "4",
-              name: "David Kim, Property Sale",
-              date: "Date: 30 August 2024",
-              title: "Top-notch market expertise",
-              quote:
-                "David's strategic approach to selling our property resulted in multiple competitive offers. His professionalism and dedication are outstanding.",
-              tag: "Home Sale",
-              avatarSrc: "http://img.b2bpic.net/free-photo/young-man-showing-new-apartment-his-surprised-happy-girlfriend_74855-10258.jpg",
-              avatarAlt: "David Kim",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-man-showing-new-apartment-his-surprised-happy-girlfriend_74855-10258.jpg",
-            },
+              id: "4",              name: "David Kim, Property Sale",              date: "Date: 30 August 2024",              title: "Top-notch market expertise",              quote:
+                "David's strategic approach to selling our property resulted in multiple competitive offers. His professionalism and dedication are outstanding.",              tag: "Home Sale",              avatarSrc: "http://img.b2bpic.net/free-photo/young-man-showing-new-apartment-his-surprised-happy-girlfriend_74855-10258.jpg",              avatarAlt: "David Kim",              imageSrc: "http://img.b2bpic.net/free-photo/young-man-showing-new-apartment-his-surprised-happy-girlfriend_74855-10258.jpg"},
             {
-              id: "5",
-              name: "Amanda Foster, Executive Relocation",
-              date: "Date: 15 July 2024",
-              title: "Perfect relocation experience",
-              quote:
-                "Relocating to Toronto was daunting, but David made finding our new home effortless. His attention to detail and client care are exceptional.",
-              tag: "Relocation",
-              avatarSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg",
-              avatarAlt: "Amanda Foster",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg?_wi=2",
-            },
+              id: "5",              name: "Amanda Foster, Executive Relocation",              date: "Date: 15 July 2024",              title: "Perfect relocation experience",              quote:
+                "Relocating to Toronto was daunting, but David made finding our new home effortless. His attention to detail and client care are exceptional.",              tag: "Relocation",              avatarSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg",              avatarAlt: "Amanda Foster",              imageSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg?_wi=2"},
             {
-              id: "6",
-              name: "Jennifer & Tom Bradley, Estate Purchase",
-              date: "Date: 12 June 2024",
-              title: "Outstanding luxury property service",
-              quote:
-                "David's expertise in luxury real estate is unmatched. He understood our vision perfectly and delivered beyond our expectations. Absolutely thrilled!",
-              tag: "Luxury Estate",
-              avatarSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg",
-              avatarAlt: "Jennifer & Tom Bradley",
-              imageSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg?_wi=2",
-            },
+              id: "6",              name: "Jennifer & Tom Bradley, Estate Purchase",              date: "Date: 12 June 2024",              title: "Outstanding luxury property service",              quote:
+                "David's expertise in luxury real estate is unmatched. He understood our vision perfectly and delivered beyond our expectations. Absolutely thrilled!",              tag: "Luxury Estate",              avatarSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg",              avatarAlt: "Jennifer & Tom Bradley",              imageSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg?_wi=2"},
           ]}
           textboxLayout="default"
           useInvertedBackground={false}
