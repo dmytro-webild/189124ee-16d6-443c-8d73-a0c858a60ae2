@@ -83,7 +83,7 @@ export default function AboutPage() {
           description="With over 15 years of experience in the Greater Toronto Area real estate market, David Azizi specializes in helping clients navigate luxury properties, investment opportunities, and first-time home purchases. My commitment to excellence and client satisfaction has earned me recognition as one of the region's top real estate professionals."
           tag="About Me"
           buttons={[{ text: "Contact David", href: "/contact" }]}
-          imageSrc="http://img.b2bpic.net/free-photo/confident-middle-aged-businesswoman-posing-near-office-building_1262-21023.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/confident-middle-aged-businesswoman-posing-near-office-building_1262-21023.jpg?_wi=2"
           imageAlt="David Azizi Real Estate Agent"
           useInvertedBackground={false}
         />
@@ -98,7 +98,7 @@ export default function AboutPage() {
             {
               id: "1",
               name: "David Azizi",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-homosexual-man-official-suit-looking-camera-close-up-shot-happy-gay-getting-dressed-wedding-ceremony-standing-hotel-room-with-his-partner-background-love-emotion-concept_74855-22675.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-homosexual-man-official-suit-looking-camera-close-up-shot-happy-gay-getting-dressed-wedding-ceremony-standing-hotel-room-with-his-partner-background-love-emotion-concept_74855-22675.jpg?_wi=1",
               imageAlt: "David Azizi, Principal Real Estate Agent",
             },
             {
@@ -110,7 +110,7 @@ export default function AboutPage() {
             {
               id: "3",
               name: "Marcus Sterling",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-homosexual-man-official-suit-looking-camera-close-up-shot-happy-gay-getting-dressed-wedding-ceremony-standing-hotel-room-with-his-partner-background-love-emotion-concept_74855-22675.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-homosexual-man-official-suit-looking-camera-close-up-shot-happy-gay-getting-dressed-wedding-ceremony-standing-hotel-room-with-his-partner-background-love-emotion-concept_74855-22675.jpg?_wi=2",
               imageAlt: "Marcus Sterling, Investment Specialist",
             },
           ]}
