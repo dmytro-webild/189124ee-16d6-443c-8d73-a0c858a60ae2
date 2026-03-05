@@ -101,7 +101,7 @@ export default function HomePage() {
           description="With over 15 years of experience in the Greater Toronto Area real estate market, David Azizi specializes in helping clients navigate luxury properties, investment opportunities, and first-time home purchases. My commitment to excellence and client satisfaction has earned me recognition as one of the region's top real estate professionals."
           tag="About Me"
           buttons={[{ text: "Learn More", href: "/about" }]}
-          imageSrc="http://img.b2bpic.net/free-photo/confident-middle-aged-businesswoman-posing-near-office-building_1262-21023.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/confident-middle-aged-businesswoman-posing-near-office-building_1262-21023.jpg?_wi=1"
           imageAlt="David Azizi Real Estate Agent"
           useInvertedBackground={false}
         />
@@ -134,21 +134,21 @@ export default function HomePage() {
               id: "1",
               name: "Luxury Penthouse - Downtown Toronto",
               price: "$2.45M",
-              imageSrc: "http://img.b2bpic.net/free-photo/family-is-resting-windowsill-bed_651396-2780.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/family-is-resting-windowsill-bed_651396-2780.jpg?_wi=1",
               imageAlt: "Downtown Toronto luxury penthouse",
             },
             {
               id: "2",
               name: "Contemporary Estate - Rosedale",
               price: "$1.89M",
-              imageSrc: "http://img.b2bpic.net/free-photo/swimming-pool-beach-luxury-hotel-type-entertainment-complex-amara-dolce-vita-luxury-hotel-resort-tekirova-kemer-turkey_146671-18719.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/swimming-pool-beach-luxury-hotel-type-entertainment-complex-amara-dolce-vita-luxury-hotel-resort-tekirova-kemer-turkey_146671-18719.jpg?_wi=1",
               imageAlt: "Rosedale contemporary estate home",
             },
             {
               id: "3",
               name: "Modern Townhouse - King West",
               price: "$1.25M",
-              imageSrc: "http://img.b2bpic.net/free-photo/luxury-bedroom-interior-with-rich-furniture-scenic-view-from-walkout-deck_1258-111483.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/luxury-bedroom-interior-with-rich-furniture-scenic-view-from-walkout-deck_1258-111483.jpg?_wi=1",
               imageAlt: "King West modern townhouse",
             },
           ]}
@@ -175,7 +175,7 @@ export default function HomePage() {
               tag: "Home Purchase",
               avatarSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg",
               avatarAlt: "Sarah Johnson",
-              imageSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg?_wi=1",
             },
             {
               id: "2",
@@ -199,7 +199,7 @@ export default function HomePage() {
               tag: "First-Time Purchase",
               avatarSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg",
               avatarAlt: "Lisa Rodriguez",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg?_wi=1",
             },
             {
               id: "4",
@@ -223,7 +223,7 @@ export default function HomePage() {
               tag: "Relocation",
               avatarSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg",
               avatarAlt: "Amanda Foster",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-man-with-keys-just-bought-new-appartment_1303-28900.jpg?_wi=2",
             },
             {
               id: "6",
@@ -235,7 +235,7 @@ export default function HomePage() {
               tag: "Luxury Estate",
               avatarSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg",
               avatarAlt: "Jennifer & Tom Bradley",
-              imageSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/handshake-after-successful-deal-couple-female-signing-contract-vertical_1163-4186.jpg?_wi=2",
             },
           ]}
           textboxLayout="default"
